@@ -46,6 +46,7 @@ export default function PortfolioGallery({motion}:{motion:boolean}) {
     <div id="rolki" className="portfolio-categories">
     {[
       {name:'Biznes', category:'BIZNES', postIds:[]},
+      {name:'Branża farmaceutyczna', category:'BRANŻA FARMACEUTYCZNA', postIds:[]},
       {name:'Beauty', category:'BEAUTY', postIds:postGroups[0].ids},
       {name:'Firma stolarska', category:'FIRMA STOLARSKA', postIds:postGroups[1].ids},
       {name:'Marka osobista', category:'MARKA OSOBISTA', postIds:postGroups[2].ids},
