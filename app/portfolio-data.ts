@@ -27,6 +27,7 @@ export const reels = [
   { id: 26, title: 'IKEA czy meble na wymiar?', category: 'FIRMA STOLARSKA', note: 'Porównanie rozwiązań do kuchni' },
   { id: 27, title: 'Immunoterapia', category: 'BRANŻA FARMACEUTYCZNA', note: 'Materiał wideo · immunoterapia' },
   { id: 28, title: 'Światowy Dzień Astmy 2026', category: 'BRANŻA FARMACEUTYCZNA', note: 'Materiał wideo · Światowy Dzień Astmy' },
+  { id: 29, title: 'Szafa dopracowana od środka', category: 'FIRMA STOLARSKA', note: 'Meble na wymiar · wnętrze szafy i oświetlenie' },
 ];
 export const posts = [
   { id: 1, title: 'Beauty, od pierwszego spojrzenia.', note: 'Grafika informacyjna · RF Double Tite', alt: 'Grafika porównująca skórę przed i tuż po zabiegu RF Double Tite', src: 'media/post-01.webp' },
@@ -62,6 +63,7 @@ export const postGroups = [
 ];
 
 export const reelPurposes: Record<number,string> = {
+  29: 'Pokazanie wnętrza szafy i zintegrowanego oświetlenia',
   27: 'Komunikacja w branży farmaceutycznej', 28: 'Komunikacja w branży farmaceutycznej',
   24: 'Prezentacja zabudowy kuchennej', 25: 'Pokazanie praktycznego rozwiązania w kuchni', 26: 'Porównanie mebli gotowych i na wymiar',
   20: 'Komunikacja biznesowa', 21: 'Komunikacja biznesowa', 22: 'Komunikacja biznesowa', 23: 'Komunikacja biznesowa',
