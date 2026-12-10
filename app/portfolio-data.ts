@@ -26,7 +26,7 @@ export const reels = [
   { id: 25, title: 'Sprytny patent do kuchni', category: 'FIRMA STOLARSKA', note: 'Meble na wymiar · rozwiązania kuchenne' },
   { id: 26, title: 'IKEA czy meble na wymiar?', category: 'FIRMA STOLARSKA', note: 'Porównanie rozwiązań do kuchni' },
   { id: 27, title: 'Immunoterapia', category: 'BRANŻA FARMACEUTYCZNA', note: 'Materiał wideo · immunoterapia' },
-  { id: 28, title: 'SDA', category: 'BRANŻA FARMACEUTYCZNA', note: 'Materiał wideo · SDA' },
+  { id: 28, title: 'Światowy Dzień Astmy 2026', category: 'BRANŻA FARMACEUTYCZNA', note: 'Materiał wideo · Światowy Dzień Astmy' },
 ];
 export const posts = [
   { id: 1, title: 'Beauty, od pierwszego spojrzenia.', note: 'Grafika informacyjna · RF Double Tite', alt: 'Grafika porównująca skórę przed i tuż po zabiegu RF Double Tite', src: 'media/post-01.webp' },
